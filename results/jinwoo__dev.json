@@ -1,0 +1,78 @@
+{
+  "name": "jinwoo",
+  "split": "dev",
+  "n": 774,
+  "time": "2026-11-23T19:24:06",
+  "metrics": {
+    "tp": 86,
+    "fp": 2,
+    "fn": 10,
+    "tn": 676,
+    "accuracy": 0.9844961240310077,
+    "precision": 0.9772727272727273,
+    "recall": 0.8958333333333334,
+    "f1": 0.9347826086956522
+  },
+  "errors": [
+    {
+      "true": "spam",
+      "pred": "ham",
+      "text": "SMS. ac Sptv: The New Jersey Devils and the Detroit Red Wings play Ice Hockey. Correct or Incorrect? End? Reply END SPTV"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "text": "Sexy Singles are waiting for you! Text your AGE followed by your GENDER as wither M or F E.G.23F. For gay men text your AGE followed by a G. e.g.23G."
+    },
+    {
+      "true": "ham",
+      "pred": "spam",
+      "text": "Let Ur Heart Be Ur Compass Ur Mind Ur Map Ur Soul Ur Guide And U Will Never loose in world....gnun - Sent via WAY2SMS.COM"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "text": "Do you realize that in about 40 years, we'll have thousands of old ladies running around with tattoos?"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "text": "How come it takes so little time for a child who is afraid of the dark to become a teenager who wants to stay out all night?"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "text": "3. You have received your mobile content. Enjoy"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "text": "Hello. We need some posh birds and chaps to user trial prods for champneys. Can i put you down? I need your address and dob asap. Ta r"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "text": "(Bank of Granite issues Strong-Buy) EXPLOSIVE PICK FOR OUR MEMBERS *****UP OVER 300% *********** Nasdaq Symbol CDGT That is a $5.00 per.."
+    },
+    {
+      "true": "ham",
+      "pred": "spam",
+      "text": "You have registered Sinco as Payee. Log in at icicibank.com and enter URN &lt;#&gt; to confirm. Beware of frauds. Do NOT share or disclose URN to anyone."
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "text": "Adult 18 Content Your video will be with you shortly"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "text": "Did you hear about the new \"Divorce Barbie\"? It comes with all of Ken's stuff!"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "text": "SMS. ac JSco: Energy is high, but u may not know where 2channel it. 2day ur leadership skills r strong. Psychic? Reply ANS w/question. End? Reply END JSCO"
+    }
+  ]
+}
