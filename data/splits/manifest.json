@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "dev": 0.15,
+    "test": 0.15
+  },
+  "source": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+  "raw_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "splits": {
+    "train": {
+      "total": 3612,
+      "spam": 449,
+      "ham": 3163,
+      "sha256": "6df097d481c0461927c43bd618e352247a744c623774c448a5d506b348ca7408"
+    },
+    "dev": {
+      "total": 774,
+      "spam": 96,
+      "ham": 678,
+      "sha256": "3f12d56c3ee087aa3e81ec5182b4e2e5b8f74c153591255e9babbf977fec097d"
+    },
+    "test": {
+      "total": 774,
+      "spam": 97,
+      "ham": 677,
+      "sha256": "fd32e448627c5052772a52f5e37d935967b59c559780fd9b635d3c421fc98d82"
+    },
+    "sample": {
+      "total": 20,
+      "spam": 10,
+      "ham": 10,
+      "sha256": "6a9a9a0cf42237a6ad33e24a853e3d899437de1c99e6460b808f2276928a064b"
+    }
+  }
+}
