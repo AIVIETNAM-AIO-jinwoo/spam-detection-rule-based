@@ -5,7 +5,7 @@ Hệ thống phát hiện tin nhắn spam bằng luật, kết hợp thống kê
 ## Bắt đầu nhanh (mọi thành viên)
 
 ```bash
-git clone <repo-url> && cd spam-detection
+git clone https://github.com/lightningntt/spam-detection-rule-based.git && cd spam-detection-rule-based
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
@@ -64,3 +64,8 @@ Nhãn luôn là chuỗi `"spam"` hoặc `"ham"`; lớp dương khi tính metric 
 - Phân tích lỗi dùng danh sách tin đoán sai trong `results/*.json`, không dùng tập test.
 
 Quy ước branch, commit và pull request: [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md).
+
+## Giấy phép
+
+- Code: giấy phép MIT, xem [LICENSE](LICENSE).
+- Dữ liệu: bộ SMS Spam Collection của UCI theo giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Nguồn và cách trích dẫn: [data/README.md](data/README.md).
