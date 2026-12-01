@@ -1,0 +1,86 @@
+{
+  "name": "linear-svm",
+  "split": "dev",
+  "n": 774,
+  "time": "2026-12-01T18:35:13",
+  "threshold": -0.3466963268299632,
+  "threshold_policy": "chi phí FP:FN = 3:1, chọn bằng 5-fold CV trên train",
+  "metrics": {
+    "tp": 89,
+    "fp": 4,
+    "fn": 7,
+    "tn": 674,
+    "accuracy": 0.9857881136950905,
+    "precision": 0.956989247311828,
+    "recall": 0.9270833333333334,
+    "f1": 0.9417989417989417
+  },
+  "errors": [
+    {
+      "true": "spam",
+      "pred": "ham",
+      "score": -0.7294,
+      "text": "Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs)"
+    },
+    {
+      "true": "ham",
+      "pred": "spam",
+      "score": -0.2726,
+      "text": "K..u also dont msg or reply to his msg.."
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "score": -1.3944,
+      "text": "Do you realize that in about 40 years, we'll have thousands of old ladies running around with tattoos?"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "score": -1.0829,
+      "text": "How come it takes so little time for a child who is afraid of the dark to become a teenager who wants to stay out all night?"
+    },
+    {
+      "true": "ham",
+      "pred": "spam",
+      "score": 0.1457,
+      "text": "We have sent JD for Customer Service cum Accounts Executive to ur mail id, For details contact us"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "score": -0.5378,
+      "text": "2/2 146tf150p"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "score": -1.2436,
+      "text": "Hello. We need some posh birds and chaps to user trial prods for champneys. Can i put you down? I need your address and dob asap. Ta r"
+    },
+    {
+      "true": "ham",
+      "pred": "spam",
+      "score": -0.2462,
+      "text": "Waiting for your call."
+    },
+    {
+      "true": "ham",
+      "pred": "spam",
+      "score": -0.3356,
+      "text": "Are you free now?can i call now?"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "score": -1.401,
+      "text": "Did you hear about the new \"Divorce Barbie\"? It comes with all of Ken's stuff!"
+    },
+    {
+      "true": "spam",
+      "pred": "ham",
+      "score": -0.439,
+      "text": "SMS. ac JSco: Energy is high, but u may not know where 2channel it. 2day ur leadership skills r strong. Psychic? Reply ANS w/question. End? Reply END JSCO"
+    }
+  ]
+}
