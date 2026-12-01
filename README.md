@@ -33,6 +33,7 @@ spam/                  Dự án chính, mỗi file là một bước của pipel
   rules.py             Bước 3 – Thống kê và luật ... Duy Dương
   metrics.py           Bước 4 – Đánh giá ........... Ngọc
   pipeline.py          Bước 5 – Tích hợp ........... Leader
+  ml/                  Phase 2 – Học máy: TF-IDF, Logistic Regression, Linear SVM, Naive Bayes
 baselines/             Baseline cá nhân sprint 1 (xem baselines/README.md)
 scripts/
   download_data.py     Tải và kiểm tra dữ liệu gốc
@@ -62,5 +63,19 @@ Nhãn luôn là chuỗi `"spam"` hoặc `"ham"`; lớp dương khi tính metric 
 - **Train** để thống kê và viết luật. **Dev** để chọn ngưỡng và so sánh. **Test** chỉ chấm một lần ở cuối sprint 3 (`--final`).
 - Không sửa file trong `data/splits/` bằng tay. `pytest` sẽ báo nếu bộ chia khác bản chung.
 - Phân tích lỗi dùng danh sách tin đoán sai trong `results/*.json`, không dùng tập test.
+
+## Phase 2 – Học máy
+
+Thay trọng số viết tay bằng trọng số học từ dữ liệu. Mọi thứ trong `spam/ml/` chỉ dùng thư viện chuẩn Python.
+
+```bash
+python scripts/ml_experiment.py           # 5-fold CV trên train, chấm dev một lần (khoảng 2–3 phút)
+python scripts/compare_results.py --split dev
+```
+
+- Logistic Regression, Linear SVM và Multinomial Naive Bayes dùng chung đặc trưng và chung quy trình chọn tham số.
+- Mọi lựa chọn (đặc trưng, C, ngưỡng) làm bằng 5-fold CV trên train. Dev chỉ dùng để chấm.
+- Ngưỡng dùng thật: chặn nhầm tệ gấp 3 lần bỏ sót (FP:FN = 3:1).
+- Kết quả nằm trong `results/ml/`. Bộ lọc học máy giữ hợp đồng chung: `SpamClassifier.predict(text)` trả về `Prediction`.
 
 Quy ước branch, commit và pull request: [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md).
